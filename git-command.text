@@ -1,0 +1,29 @@
+=====setup git config======
+ 1.git config --global user.name "github user name"
+ 2.git config --global user.email "github user email"
+
+
+1. git init
+2. git add [file name]
+       git add .====<all fil and folder add>
+3. git commit -m "commit message"
+4. git push -u origin main/master == first push
+     git push == <condition is you have to one branch>
+
+  ====== create new branch=======   
+       default branch is master
+#> git branch -M main [ branch name changed ]
+#> git branch <branch-name> [ create a new branch ]
+#> git checkout <branch-name> [ checkout to the branch ]
+#> git checkout <branch-name> [ switch to the branch ]
+
+
+====== optional=======
+#> git branch [ check the branch]
+#> git status [ check the git status]
+
+=====ignore any file and floder=======
+created a .gitignore file and write to your ignor file name or folder name
+
+========tarminal clear=====
+clear/cls
